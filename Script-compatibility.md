@@ -61,7 +61,7 @@ if not os.path.exists(workspace.output_prefix(job_info)):
 outpath = workspace.output_path(job_info)
 </pre>
 
-What now? If you are using PyRosetta, the rest of your code can simply go below, making sure to import your pose from `pdbpath` and, once your code has run, dump your pose file to `outpath` using `pose.dump_pdb(outpath)`.
+What now? If you are using PyRosetta, the rest of your code can go below, making sure to import your pose from `pdbpath` and, once your code has run, dump your pose file to `outpath` using `pose.dump_pdb(outpath)`.
 
 If you are using RosettaScripts, simply call it from within Python, using `pdbpath` and `outpath`:
 <pre>
