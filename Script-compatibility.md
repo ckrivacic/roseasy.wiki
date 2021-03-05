@@ -44,7 +44,7 @@ Now all you need to do is feed `pdbpath` and `outpath` into your currently worki
 
 ### Putting it all together
 
-Say you have a script that requires a DesignWorkspace, and you have a python file with the following code:
+Say you have a script that requires a DesignWorkspace, and you have a python file with the following code (**you can copy this part verbatim if you want)**:
 <pre>
 from roseasy import pipeline  
 def get_workspace(root_dir, step):  
