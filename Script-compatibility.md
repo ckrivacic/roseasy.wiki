@@ -24,7 +24,7 @@ Replace DesignWorkspace with ValidationWorkspace if you want each input to get i
 
 ### get_workspace()
 
-The `get_workspace()` function merely tells RosEasy's submission command which type of workspace to create for your script. The two types of workspaces currently available are `DesignWorkspace` and `ValidationWorkspace`. DesignWorkspaces are, as the name would imply, intended for scripts where the sequence changes, and therefore it does not matter which input produced the output file. Therefore, DesignWorkspaces place all output files in a single output folder. ValidationWorkspaces, on the other hand, are intended for scripts where the input file _does_ matter, such as when predicting the structure of many different designs. Therefore, ValidationWorkspaces place each output pdb into an output subfolder named after their input file.
+The `get_workspace()` function tells RosEasy's submission command which type of workspace to create for your script. The two types of workspaces currently available are `DesignWorkspace` and `ValidationWorkspace`. DesignWorkspaces are, as the name would imply, intended for scripts where the sequence changes, and therefore it does not matter which input produced the output file. Therefore, DesignWorkspaces place all output files in a single output folder. ValidationWorkspaces, on the other hand, are intended for scripts where the input file _does_ matter, such as when predicting the structure of many different designs. Therefore, ValidationWorkspaces place each output pdb into an output subfolder named after their input file.
 
 To define which type of workspace your script uses, place one of the following code blocks somewhere in your script:
 
