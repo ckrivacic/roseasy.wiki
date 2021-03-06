@@ -64,3 +64,5 @@ Therefore, the safest way to ensure the correct files are called at each step is
 * Place all parameter files meant to be used by the whole project in the project_params/ directory
 * For parameters meant to be used for all of a certain type of run (i.e., a design run vs. validation run), place them in `project_params/designs/` or `project_params/validated_designs/`.
 * Parameters meant for a specific step should be placed in that step's sub-workspace directory. This means you must create the folder structure for that sub-workspace before submitting the job to the cluster using `roseasy submit <script_path> --make-dirs`.
+
+Alternatively, you can always hardcode a path to your parameter file in your run script, at the cost of making your script less generalizable.
