@@ -52,10 +52,15 @@ RosEasy knows about all of these files, helping it do things like submit jobs, t
 
 As mentioned, RosEasy knows how to look for things like resfiles, loops files, constraints files, and filter files, whose paths can be obtained by calling `workspace.resfile` (for example). These files can be general for the whole project, or specific for a certain step. RosEasy will look for these files in the following order, ensuring that each step uses the correct parameter file:
 <pre>
-workspace focus directory (e.g. 01_designs/resfile)
-project_params/focus_dir (e.g. project_params/01_designs/resfile)
-workspace root directory (e.g. resfile)
-project_params/ directory (e.g. project_params/resfile)
-standard_params/focus_dir (e.g. standard_params/01_designs/resfile)
-standard_params/ (e.g. standard_params/resfile)
+1. workspace focus directory (e.g. 01_designs/resfile)
+2. project_params/subworkspace_type (e.g. project_params/designs/resfile)
+3. workspace root directory (e.g. resfile)
+4. project_params/ directory (e.g. project_params/resfile)
+5. standard_params/subworkspace_type (e.g. standard_params/validated_designs/resfile)
+6. standard_params/ (e.g. standard_params/resfile)
 </pre>
+
+Therefore, the safest way to ensure the correct files are called at each step is to 
+* Place all parameter files meant to be used by the whole project in the project_params/ directory
+* For parameters meant to be used for all of a certain type of run (i.e., a design run vs. validation run), place them in `project_params/designs` or `project_params/validated_designs`.
+* Parameters meant for a specific step should be placed in that step's sub-workspace directory. This means you must create the folder structure for that sub-workspace before submitting the job to the cluster using `roseasy submit <script_path> --make-dirs`.
