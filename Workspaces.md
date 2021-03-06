@@ -1,3 +1,5 @@
+### Workspace definition
+
 RosEasy operates on the concept of a workspace. Workspaces are a great way to organize design projects, and help keep track of which protocols were run at each step, input and output files, parameters, binary locations, and more. Workspaces can also be recursive, meaning you can have a workspace within a workspace. For example, a project with one design step and one validation step might have a folder structure that looks something like this:
 
 <pre>
@@ -45,3 +47,15 @@ project_params/
 </pre>
 
 RosEasy knows about all of these files, helping it do things like submit jobs, track protocols, and filter designs from one step to the next.
+
+### Workspace file priority
+
+As mentioned, RosEasy knows how to look for things like resfiles, loops files, constraints files, and filter files, whose paths can be obtained by calling `workspace.resfile` (for example). These files can be general for the whole project, or specific for a certain step. RosEasy will look for these files in a certain order, ensuring that each step uses the correct parameter file:
+<pre>
+workspace focus directory (e.g. 01_designs/resfile)
+project_params/focus_dir (e.g. project_params/01_designs/resfile)
+workspace root directory (e.g. resfile)
+project_params/ directory (e.g. project_params/resfile)
+standard_params/focus_dir (e.g. standard_params/01_designs/resfile)
+standard_params/ (e.g. standard_params/resfile)
+</pre>
