@@ -1,7 +1,7 @@
 RosEasy is designed such that any Rosetta workflow, whether it's made using RosettaScripts, PyRosetta, or bash, is compatible with minor modifications. The basic requirements for compatibility are that your script must either be written in Python or be called by Python, you must have a get_workspace() function in your script (detailed below), and if you are submitting your jobs to a cluster, you must include a few lines of code to help you figure out which input file goes with which task number.
 
 
-### tl/dr
+### tl;dr
 
 Add this to the top of your script:
 <pre>
