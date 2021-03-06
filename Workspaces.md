@@ -62,5 +62,5 @@ As mentioned, RosEasy knows how to look for things like resfiles, loops files, c
 
 Therefore, the safest way to ensure the correct files are called at each step is to 
 * Place all parameter files meant to be used by the whole project in the project_params/ directory
-* For parameters meant to be used for all of a certain type of run (i.e., a design run vs. validation run), place them in `project_params/designs` or `project_params/validated_designs`.
+* For parameters meant to be used for all of a certain type of run (i.e., a design run vs. validation run), place them in `project_params/designs/` or `project_params/validated_designs/`.
 * Parameters meant for a specific step should be placed in that step's sub-workspace directory. This means you must create the folder structure for that sub-workspace before submitting the job to the cluster using `roseasy submit <script_path> --make-dirs`.
