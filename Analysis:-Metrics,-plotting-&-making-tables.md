@@ -8,7 +8,7 @@ Once you've added your filter, RosEasy will prepend 'EXTRA_METRIC_' to the user-
 
 ### Plotting
 
-The command `roseasy plot <output_dirs>` parses one or more directories full of PDB files and creates a GUI that can plot any metric against any other metric. The first time you run this for a directory it can take a while, but the parsed metrics are saved to the output directory so subsequent commands to plot the same designs will be quick. 
+The command `roseasy plot <input_or_output_dirs>` parses one or more directories full of PDB files and creates a GUI that can plot any metric against any other metric. The first time you run this for a directory it can take a while, but the parsed metrics are saved to the output directory so subsequent commands to plot the same designs will be quick. 
 
 **Basic plotting functionality**
 
