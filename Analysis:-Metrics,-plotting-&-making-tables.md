@@ -1,6 +1,6 @@
 RosEasy has several useful tools for analyzing the results of design projects, such as a plotting GUI and a `make_tables` function. As long as you set up and run filters via the FiltersContainer object (see `standard_params/filters.py`; more detail coming later), no additional work should be required for RosEasy to recognize and help analyze any metrics you are interested in. However, sticking to RosEasy's naming conventions will help make analysis even easier.
 
-### Metric naming conventions
+### User-defined metrics & naming conventions
 
 While you are free to implement filters in any way you like, you may find it easiest to work within the protocols established by the default RosEasy scripts. Most metrics you are interested in are likely to be implemented as Rosetta filters. The simplest way to add a Rosetta filter that is not included by default is to make a copy of `filters.py`, place it in `project_params/`, and then add your metric to `project_params/filters.py`. Right now, the easiest way to do this is to write an XML string as if you were using RosettaScripts, place it in the `get_default_filters()` function within the `FilterContainer` object, then use `XMLObjects.static_get_filter(string)` to create a filter object, making sure to append that object to the `filter_objs` list defined within `get_default_filters()`. It would be nice to have a more hassle-free way of adding new filters, ideally by simply placing an XML file in `project_params`, so feel free to add that functionality and create a pull request.
 
