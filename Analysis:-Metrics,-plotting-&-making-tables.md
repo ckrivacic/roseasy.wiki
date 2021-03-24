@@ -33,7 +33,7 @@ Sometimes it is more useful to look at the distribution of a single metric for d
 `i: insert mode (places cursor in text box, allowing you to type notes)`  
 `<esc>: default mode (lets you use j and k to scroll designs)`
 
-###Making tables
+### Making tables
 
 RosEasy's `make_tables` command creates an excel file that summarizes the best designs in the provided output directory. It can be used with both Design and Validation workspaces but is typically more useful for the latter. The command does not make a row for each structure in the folder; instead, it (a) filters designs based on any metrics the user provides when calling the command, and (b) clusters designs by sequence. Clustering by structure is also possible, and the code is there, but it's disabled right now because it breaks when you have designs of differing lengths. I plan to add it back in as an option at some point, but in the meantime let me know if that's something you need and I can prioritize it.
 
