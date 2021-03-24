@@ -14,9 +14,13 @@ The command `roseasy plot <output_dirs>` parses one or more directories full of 
 
 Once the GUI is generated, you will see a scatter plot where each point represents a different PDB file. You can choose which metrics to plot on the X and Y axis using the dropdown menus just below the scatter plot (you may have to resize the window to get these to show). Below that is a field where you can add notes about a given graph/design. These notes are saved automatically.
 
+**Context menus**
+
 If you right-click on one of the points, you will get a menu with several options. You can open the file represented by the point in PyMOL or Chimera (so long as the program is in your $PATH), and you can copy the path to the PDB file (I think this is broken at the moment). Additionally, if you have a file with a `.sho` extension in your workspace's root directory, or any directory directly between the PDB directory and the workspace's root directory, it will show up in the context menu. Clicking on it will cause RosEasy to run that file as an executable with the targeted PDB file as the first argument. In practice, this means you can create a `.sho` file makes a PyMOL session with your design and input models aligned, and any regions of interest colored as you see fit. An example is included and should be copied automatically to your workspace. Note that if you have more than one `.sho` file, this can sometimes break this functionality.
 
-When plotting multiple output folders, such as each output subdirectory in a ValidationWorkspace, a menu will appear to the left of the plotting area. Selecting a folder from the menu will cause that folder's PDB files to be drawn on the plot. You can select multiple folders at once by using <SHIFT> or <CTRL/CMD> while selecting, and points will be colored automatically by their folder.
+**Plotting multiple designs**
+
+To plot multiple designs, just add each output folder as an argument to the plot command. Pattern expansion also works, eg. `roseasy plot 03_validated_designs/outputs/*`. When plotting multiple output folders, such as each output subdirectory in a ValidationWorkspace, a menu will appear to the left of the plotting area. Selecting a folder from the menu will cause that folder's PDB files to be drawn on the plot. You can select multiple folders at once by using <SHIFT> or <CTRL/CMD> while selecting, and points will be colored automatically by their folder.
 
 **Filtering points**
 
