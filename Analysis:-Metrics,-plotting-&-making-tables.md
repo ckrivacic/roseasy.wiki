@@ -32,7 +32,7 @@ You can open a filter pane by clicking on the `View` menu at the top of the GUI,
 
 **Violin plots**
 
-Sometimes it is more useful to look at the distribution of a single metric for different designs, rather than a scatter plot of two different metrics. For this, you can use the command `roseasy violin <ouput_folders>`. Behavior is otherwise similar to the `plot` command.
+Sometimes it is more useful to look at the distribution of a single metric for many different designs, rather than a scatter plot of two different metrics for a single design. For this, you can use the command `roseasy violin <ouput_folders>`. Behavior is otherwise similar to the `plot` command.
 
 **Keyboard shortcuts**
 
