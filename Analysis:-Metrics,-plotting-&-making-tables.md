@@ -24,7 +24,7 @@ If you right-click on one of the points, you will get a menu with several option
 
 **Plotting multiple designs**
 
-To plot multiple designs, just add each output folder as an argument to the plot command. Pattern expansion also works, eg. `roseasy plot 03_validated_designs/outputs/*`. When plotting multiple output folders, such as each output subdirectory in a ValidationWorkspace, a menu will appear to the left of the plotting area. Selecting a folder from the menu will cause that folder's PDB files to be drawn on the plot. You can select multiple folders at once by using <SHIFT> or <CTRL/CMD> while selecting, and points will be colored automatically by their folder.
+To plot multiple designs, just add each output folder as an argument to the plot command. Pattern expansion also works, eg. `roseasy plot 03_validated_designs/outputs/*`. When plotting multiple output folders, such as each output subdirectory in a ValidationWorkspace, a menu will appear to the left of the plotting area. Selecting a folder from the menu will cause that folder's PDB files to be drawn on the plot. You can select multiple folders at once by using \<SHIFT\> or <CTRL/CMD> while selecting, and points will be colored automatically by their folder.
 
 **Filtering points**
 
