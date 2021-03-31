@@ -50,7 +50,7 @@ RosEasy knows about all of these files, helping it do things like submit jobs, t
 
 ### Workspace file priority
 
-As mentioned, RosEasy knows how to look for things like resfiles, loops files, constraints files, and filter files, whose paths can be obtained by calling `workspace.resfile` (for example). These files can be general for the whole project, or specific for a certain step. RosEasy will look for these files in the following order, ensuring that each step uses the correct parameter file:
+As mentioned, RosEasy knows how to look for things like resfiles, loops files, constraints files, and filter files, whose paths can be obtained by calling `workspace.resfile` (for example). These files can be general for the whole project, or specific for a certain step. You can also look for a file not directly supported by RosEasy with `workspace.find_path('filename')`. RosEasy will look for these files in the following order, ensuring that each step uses the correct parameter file:
 <pre>
 1. workspace focus directory (e.g. 01_designs/resfile)
 2. project_params/subworkspace_type (e.g. project_params/designs/resfile)
